@@ -1,8 +1,3 @@
-# MỤC LỤC
-- [Mục 1: ESXi](#-mục-1-esxi)
-- [Mục 2: VirtualBox](#-mục-2-virtualbox)
-
-
 # 1. DBSAFER Enterprise là gì
 
 DBSAFER Enterprise là một bộ giải pháp Database Access Control (DAC) và Privileged Access Management (PAM) do công ty PNPSECURE phát triển.
